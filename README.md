@@ -5,7 +5,6 @@ Application collaborative de suivi des bus universitaires.
 
 ## 🎓 Informations académiques
 
-- Université : Université Mohammed Premier – Oujda
 - Établissement : École Supérieure de Technologie – Nador
 - Département : Innovation Technologique et Ingénierie Informatique (IT2I)
 - Filière : Ingénierie Logicielle et Cybersécurité (ILCS)
