@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'data/demo_seeder.dart';
 import 'screens/home_screen.dart';
+import 'screens/add_report_screen.dart';
+import 'services/eta_calculator.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -17,13 +19,13 @@ class MyApp extends StatelessWidget {
       title: 'BusWatch Campus',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF1565C0),
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1565C0)),
         useMaterial3: true,
       ),
-      // Le formulaire et le calcul ETA seront raccordés ici.
-      home: const HomeScreen(),
+      home: HomeScreen(
+        calculateEta: EtaCalculator.calculate,
+        reportBuilder: (id) => AddReportScreen(initialLineId: id),
+      ),
     );
   }
 }
